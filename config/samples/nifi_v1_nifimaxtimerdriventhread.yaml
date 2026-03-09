@@ -1,0 +1,9 @@
+apiVersion: nifi.sagiv.org/v1
+kind: NifiMaxTimerDrivenThread
+metadata:
+  labels:
+    app.kubernetes.io/name: nifi-max-threads-operator
+    app.kubernetes.io/managed-by: kustomize
+  name: nifimaxtimerdriventhread-sample
+spec:
+  # TODO(user): Add fields here

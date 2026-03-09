@@ -1,0 +1,4 @@
+## Append samples of your project ##
+resources:
+- nifi_v1_nifimaxtimerdriventhread.yaml
+# +kubebuilder:scaffold:manifestskustomizesamples
